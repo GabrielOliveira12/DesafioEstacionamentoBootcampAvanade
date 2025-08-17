@@ -1,0 +1,14 @@
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/bin/Debug/net9.0/DesafioEstacionamentoAvanade
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/bin/Debug/net9.0/DesafioEstacionamentoAvanade.deps.json
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/bin/Debug/net9.0/DesafioEstacionamentoAvanade.runtimeconfig.json
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/bin/Debug/net9.0/DesafioEstacionamentoAvanade.dll
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/bin/Debug/net9.0/DesafioEstacionamentoAvanade.pdb
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.GeneratedMSBuildEditorConfig.editorconfig
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.AssemblyInfoInputs.cache
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.AssemblyInfo.cs
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.csproj.CoreCompileInputs.cache
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.dll
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/refint/DesafioEstacionamentoAvanade.dll
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.pdb
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/DesafioEstacionamentoAvanade.genruntimeconfig.cache
+/home/gabriel/desafio-estacionamento-avanade/DesafioEstacionamentoAvanade/obj/Debug/net9.0/ref/DesafioEstacionamentoAvanade.dll
